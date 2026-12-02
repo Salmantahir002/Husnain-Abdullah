@@ -416,11 +416,11 @@ h1, h2, h3, h4, h5, h6 {
 /* =========================================
    8. CARDS
    ========================================= */
-#experience h1, #qualification h1, #research h1 { 
+#experience h1, #qualification h1, #research h1, #supervision h1 { 
   text-align: center; font-size: 2rem; margin-bottom: 30px; color: var(--foreground); 
 }
 
-.experience-card, .qualification-card, .research-card {
+.experience-card, .qualification-card, .research-card, .supervision-card { 
   background: var(--card); 
   color: var(--card-foreground);
   border-radius: var(--radius); 
@@ -430,13 +430,13 @@ h1, h2, h3, h4, h5, h6 {
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.experience-card:hover, .qualification-card:hover, .research-card:hover { 
+.experience-card:hover, .qualification-card:hover, .research-card:hover, .supervision-card:hover { 
   transform: translateY(-4px); 
   box-shadow: 0 12px 32px rgba(0,0,0,0.08); 
   border-color: var(--primary); 
 }
 
-.experience-card h3, .qualification-card h3, .research-card h3 { 
+.experience-card h3, .qualification-card h3, .research-card h3, .supervision-card h3 { 
   font-size: 1.25rem; margin: 0 0 6px 0; color: var(--foreground); 
 }
 .exp-org, .qual-org, .research-authors { font-size: 1rem; color: var(--muted-foreground); margin: 2px 0 6px 0; }
@@ -586,5 +586,3 @@ h1, h2, h3, h4, h5, h6 {
     border-width: 3px;      /* Slightly thinner border */
   }
 }
-
-
