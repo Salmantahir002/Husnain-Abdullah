@@ -416,11 +416,11 @@ h1, h2, h3, h4, h5, h6 {
 /* =========================================
    8. CARDS
    ========================================= */
-#experience h1, #qualification h1, #research h1, #supervision h1 { 
+#experience h1, #qualification h1, #research h1, #supervision h1, #achievements h1 { 
   text-align: center; font-size: 2rem; margin-bottom: 30px; color: var(--foreground); 
 }
 
-.experience-card, .qualification-card, .research-card, .supervision-card { 
+.experience-card, .qualification-card, .research-card, .supervision-card, .achievement-card { 
   background: var(--card); 
   color: var(--card-foreground);
   border-radius: var(--radius); 
@@ -430,14 +430,39 @@ h1, h2, h3, h4, h5, h6 {
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.experience-card:hover, .qualification-card:hover, .research-card:hover, .supervision-card:hover { 
+.experience-card:hover, .qualification-card:hover, .research-card:hover, .supervision-card:hover, .achievement-card:hover { 
   transform: translateY(-4px); 
   box-shadow: 0 12px 32px rgba(0,0,0,0.08); 
   border-color: var(--primary); 
 }
 
-.experience-card h3, .qualification-card h3, .research-card h3, .supervision-card h3 { 
+.experience-card h3, .qualification-card h3, .research-card h3, .supervision-card h3, .achievement-card h3 { 
   font-size: 1.25rem; margin: 0 0 6px 0; color: var(--foreground); 
+}
+.achievement-media {
+  margin-top: 14px;
+  padding: 14px;
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) - 2px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.achievement-media img {
+  max-width: 100%;
+  max-height: 440px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: calc(var(--radius) - 2px);
+  display: block;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.22), 0 6px 12px rgba(0, 0, 0, 0.14);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.achievement-card:hover .achievement-media img {
+  transform: translateY(-3px) scale(1.01);
+  box-shadow: 0 22px 42px rgba(0, 0, 0, 0.28), 0 10px 18px rgba(0, 0, 0, 0.16);
 }
 .exp-org, .qual-org, .research-authors { font-size: 1rem; color: var(--muted-foreground); margin: 2px 0 6px 0; }
 .exp-date, .qual-year, .research-status, .research-journal { font-size: 0.95rem; color: var(--muted-foreground); opacity: 0.8; }
@@ -498,6 +523,8 @@ h1, h2, h3, h4, h5, h6 {
   .icon-bar a, .footer-icons a { width: 44px; height: 44px; font-size: 1.25rem; padding: 8px; }
   .icon-bar { gap: 14px; }
   .achievement-item img { height: auto; }
+  .achievement-media { padding: 8px; }
+  .achievement-media img { max-height: 300px; }
   body, p, li, a { line-height: 1.55; font-size: 16px; }
 }
 
